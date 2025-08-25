@@ -1,0 +1,79 @@
+.level-complete-container {
+  text-align: center;
+  margin-top: 4rem;
+  user-select: none;
+  position: relative;
+}
+
+.trophy-container {
+  font-size: 6rem;
+  animation: bounce 1s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.ribbons-container {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  width: 300px;
+  height: 400px;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+
+.ribbon {
+  position: absolute;
+  bottom: 0;
+  width: 20px;
+  height: 70px;
+  background: linear-gradient(45deg, #6c63ff, #a599ff);
+  opacity: 0.8;
+  border-radius: 10px;
+  animation: fly 4s linear infinite;
+}
+
+.ribbon:nth-child(odd) {
+  left: 30%;
+  animation-delay: calc(var(--i) * 0.3s);
+}
+
+.ribbon:nth-child(even) {
+  left: 60%;
+  animation-delay: calc(var(--i) * 0.5s);
+}
+
+.ribbon:nth-child(1) { --i:1; }
+.ribbon:nth-child(2) { --i:2; }
+.ribbon:nth-child(3) { --i:3; }
+.ribbon:nth-child(4) { --i:4; }
+.ribbon:nth-child(5) { --i:5; }
+.ribbon:nth-child(6) { --i:6; }
+.ribbon:nth-child(7) { --i:7; }
+.ribbon:nth-child(8) { --i:8; }
+.ribbon:nth-child(9) { --i:9; }
+.ribbon:nth-child(10) { --i:10; }
+.ribbon:nth-child(11) { --i:11; }
+.ribbon:nth-child(12) { --i:12; }
+.ribbon:nth-child(13) { --i:13; }
+.ribbon:nth-child(14) { --i:14; }
+.ribbon:nth-child(15) { --i:15; }
+.ribbon:nth-child(16) { --i:16; }
+.ribbon:nth-child(17) { --i:17; }
+.ribbon:nth-child(18) { --i:18; }
+.ribbon:nth-child(19) { --i:19; }
+.ribbon:nth-child(20) { --i:20; }
+
+@keyframes fly {
+  0% {
+    transform: translateY(100%);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(-120%) rotate(360deg);
+    opacity: 0;
+  }
+}
